@@ -1,0 +1,140 @@
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: rgba(4, 12, 77, 0.993);
+  background-image: url(../Imagens/login/mesh-gradient.png);
+  background-size: cover;
+  background-position: center;
+}
+.container {
+  width: 600px;
+  height: 550px;
+  background-color: rgba(58, 37, 219, 0.2);
+  color: rgb(255, 255, 255);
+  border: 3px solid rgba(0, 102, 255, 2);
+  border-radius: 7px;
+  padding: 50px 60px;
+  box-shadow: rgba(0, 0, 0, 0.8) 0px 30px 90px;
+}
+
+.logo {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 10px;
+}
+
+.input-box {
+  position: relative;
+  width: 100%;
+  height: 90px;
+  margin: 15px 0 0 0;
+}
+
+.input-box input {
+  width: 100%;
+  height: 75%;
+  background-color: rgba(58, 37, 219, 0.2);
+  font-size: 20px;
+  border: 2px solid rgba(0, 102, 255, 2);
+  outline: none;
+  color: white;
+  padding: 20px 45px 20px 20px;
+  border-radius: 17px;
+}
+
+.input-box input::placeholder {
+  color: rgb(193, 193, 193);
+}
+
+.input-box i {
+  position: absolute;
+  right: 15px;
+  top: 23%;
+  font-size: 25px;
+}
+
+.remenber {
+  display: flex;
+  justify-content: space-between;
+  padding-left: 3px;
+  padding-right: 5px;
+  margin-bottom: 25px;
+  font-size: 20px;
+  text-decoration: none;
+  max-width: -15px 0 15px;
+  cursor: pointer;
+  vertical-align: middle;
+}
+
+input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  vertical-align: text-top;
+}
+
+.forgot-register a {
+  padding-top: 20px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  font-size: 17px;
+  text-decoration: none;
+  max-width: -15px 0 15px;
+  color: white;
+}
+
+.remenber label input {
+  accent-color: black;
+}
+
+.remenber a {
+  text-decoration: none;
+  color: white;
+}
+
+.remenber a:hover {
+  text-decoration: underline;
+}
+
+.login {
+  width: 100%;
+  height: 80px;
+  font-size: 20px;
+  border-radius: 50px;
+  background-color: #a3ffbf;
+  font-weight: 700;
+  padding-top: -10px;
+  cursor: pointer;
+}
+
+.login:hover {
+  background-color: transparent;
+  border: 2px solid rgba(0, 102, 255, 2);
+  color: white;
+  transition: 0.5s;
+}
+
+.register {
+  font-size: 20px;
+  text-align: center;
+  margin: 20px 0 15px;
+}
+
+.register a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+}
+
+.register a:hover {
+  text-decoration: underline;
+}

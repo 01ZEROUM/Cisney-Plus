@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cisney+ | Filmes & Séries</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./CSS/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+
+  <!-- CABEÇALHO -->
+  <header class="cabecalho">
+
+    <a href="./index.html">
+      <img id="logo" src="./Imagens/Logo_Cisney+_3.png" alt="Logo_Cisney">
+    </a>
+
+    <nav class="navbar">
+      <a href="#inicio"><i class='bx  bx-home-alt' style='color:#ffffff'></i> Início</a>
+      <a href="./filmes.html"><i class='bx  bx-movie' style='color:#ffffff'></i> Filmes</a>
+      <a href="#series"><i class='bx  bx-tv' style='color:#ffffff'></i> Séries</a>
+      <a href="#lancamentos"><i class='bx  bx-news' style='color:#ffffff'></i> Lançamentos</a>
+    </nav>
+
+    <div class="acoes">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#ffffff" viewBox="0 0 24 24">
+        <path d="m18,10c0-4.41-3.59-8-8-8S2,5.59,2,10s3.59,8,8,8c1.85,0,3.54-.63,4.9-1.69l5.1,5.1,1.41-1.41-5.1-5.1c1.05-1.36,1.69-3.05,1.69-4.9Zm-14,0c0-3.31,2.69-6,6-6s6,2.69,6,6-2.69,6-6,6-6-2.69-6-6Z"></path>
+      </svg><input type="search" placeholder="Pesquisar...">
+      <a href="login.html">Entrar</a>
+      <a href="">Registrar-se</a>
+    </div>
+  </header>
+
+  <!-- INÍCIO -->
+
+  <section class="inicio-slide swiper" id="inicio">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide container">
+        <img src="./Imagens/Slides/Spider-man.jpg" alt="Spider-man">
+        <div class="inicio-text">
+          <span>Universo Marvel</span>
+          <h1>Homem-Aranha: <br> Sem Volta Para Casa</h1>
+          <a class="btn" href="./sinopse.html">Ver mais <i class='bx  bx-play' style='color:#ffffff' width='36'></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="swiper-slide container">
+        <img src="./Imagens/Slides/Ironman.jpg" alt="Vingadores: Guerra Infinita">
+        <div class="inicio-text">
+          <span>Universo Marvel</span>
+          <h1>Vingadores: <br> Guerra Infinita</h1>
+          <a class="btn" href="./sinopse.html">Ver mais <i class='bx  bx-play' style='color:#ffffff'></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="swiper-slide container">
+        <img src="https://pbs.twimg.com/media/Ge70hdKWAAA5_0m?format=jpg&name=4096x4096" alt="Superman">
+        <div class="inicio-text">
+          <span>Universo DC Comics</span>
+          <h1>Superman</h1>
+          <a class="btn" href="./sinopse.html">Ver mais <i class='bx  bx-play' style='color:#ffffff'></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="swiper-pagination"></div>
+  </section>
+
+  <div class="trailer">
+
+    <iframe width="877" height="366" src="https://www.youtube.com/embed/spJoZReeIeQ?autoplay=1&mute=1&controls=0&modestbranding=1&rel=0&loop=1&playlist=spJoZReeIeQ&showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+  </div>
+
+
+  <!--FILMES -->
+  <section class="filmes" id="filmes">
+    <h2 class="heading">Melhores filmes da semana</h2>
+
+    <!--FILMES CONTAINER-->
+    <div class="filmes-container">
+
+      <!--BOX 1-->
+      <div class="box">
+        <div class="box-img">
+          <img src="./Imagens/Filmes/Como Treinar Seu Dragão.webp" alt="">
+        </div>
+        <h3>Como treinar Seu Dragão (2025)</h3>
+        <span>140 min | Ação</span>
+      </div>
+
+      <!--BOX 2-->
+      <div class="box">
+        <div class="box-img">
+          <img src="https://i.redd.it/oal0dnbot2m21.jpg" alt="">
+        </div>
+        <h3>Vingadores: Ultimato</h3>
+        <span>240 min | Ação</span>
+      </div>
+
+      <!--BOX 3-->
+      <div class="box">
+        <div class="box-img">
+          <img src="https://posters.movieposterdb.com/22_02/2018/1270797/l_1270797_9f748b5b.jpg" alt="">
+        </div>
+        <h3>Venom</h3>
+        <span>127 min | Ação</span>
+      </div>
+
+      <!--BOX 4-->
+      <div class="box">
+        <div class="box-img">
+          <img src="https://i.redd.it/zneipeuyt77e1.jpeg" alt="">
+        </div>
+        <h3>Superman (2025)</h3>
+        <span>120 min | Ação</span>
+      </div>
+
+      <!--BOX 5-->
+      <div class="box">
+        <div class="box-img">
+          <img src="https://upload.wikimedia.org/wikipedia/en/4/4c/Deadpool_%26_Wolverine_poster.jpg" alt="">
+        </div>
+        <h3>Deadpool & Wolverine</h3>
+        <span>140 min | Ação</span>
+      </div>
+
+      <!--BOX 6-->
+      <div class="box">
+        <div class="box-img">
+          <img src="https://upload.wikimedia.org/wikipedia/en/7/74/Guardians_of_the_Galaxy_Vol._3_poster.jpg" alt="">
+        </div>
+        <h3>Guardiões da Galaxia</h3>
+        <span>150 min | Ação</span>
+      </div>
+
+      <!--BOX 7 -->
+      <div class="box">
+        <div class="box-img">
+          <img src="https://lumiere-a.akamaihd.net/v1/images/gife454xsaa8wv-_3e8071e7.jpeg" alt="">
+        </div>
+        <h3>Divertida-Mente 2</h3>
+        <span>100 min | Animação</span>
+      </div>
+
+      <!--BOX 8 -->
+      <div class="box">
+        <div class="box-img">
+          <img src="./Imagens/Filmes/demon_slayer__kimetsu_no_yaiba__infinity_castle_ver2.jpg" alt="">
+        </div>
+        <h3>Demon Slayer | Castelo Infinito (2025)</h3>
+        <span>107 min | Animação</span>
+      </div>
+
+      <!--BOX 9 -->
+      <div class="box">
+        <div class="box-img">
+          <img src="./Imagens/Filmes/captain-american.jpg" alt="">
+        </div>
+        <h3>Capitão América (2025)</h3>
+        <span>120 min | Ação</span>
+      </div>
+
+      <!--BOX 10 -->
+      <div class="box">
+        <div class="box-img">
+          <img src="./Imagens/Filmes/f1.jpg" alt="">
+        </div>
+        <h3>F1: O Filme (2025)</h3>
+        <span>150 min | Drama</span>
+      </div>
+    </div>
+  </section>
+  <!--LANÇAMENTOS -->
+  <section class="lancamentos" id="lancamentos">
+    <h2 class="heading">Lançamentos</h2>
+
+    <!--LANÇAMENTOS CONTAINER-->
+    <div class="lancamentos-container swiper">
+      <div class="swiper-wrapper">
+        <!--BOX 1-->
+        <div class="swiper-slide box">
+          <div class="box-img">
+            <img src="./Imagens/Filmes/Como Treinar Seu Dragão.webp" alt="">
+          </div>
+          <h3>Como treinar Seu Dragão (2025)</h3>
+          <span>140 min | Ação</span>
+        </div>
+
+        <!--BOX 2-->
+        <div class="swiper-slide box">
+          <div class="box-img">
+            <img src="https://i.redd.it/oal0dnbot2m21.jpg" alt="">
+          </div>
+          <h3>Vingadores: Ultimato</h3>
+          <span>240 min | Ação</span>
+        </div>
+
+        <!--BOX 3-->
+        <div class="swiper-slide box">
+          <div class="box-img">
+            <img src="https://posters.movieposterdb.com/22_02/2018/1270797/l_1270797_9f748b5b.jpg" alt="">
+          </div>
+          <h3>Venom</h3>
+          <span>127 min | Ação</span>
+        </div>
+
+        <!--BOX 4-->
+        <div class="swiper-slide box">
+          <div class="box-img">
+            <img src="https://i.redd.it/zneipeuyt77e1.jpeg" alt="">
+          </div>
+          <h3>Superman (2025)</h3>
+          <span>120 min | Ação</span>
+        </div>
+
+        <!--BOX 5-->
+        <div class="swiper-slide box">
+          <div class="box-img">
+            <img src="https://upload.wikimedia.org/wikipedia/en/4/4c/Deadpool_%26_Wolverine_poster.jpg" alt="">
+          </div>
+          <h3>Deadpool & Wolverine</h3>
+          <span>140 min | Ação</span>
+        </div>
+
+        <!--BOX 6-->
+        <div class="swiper-slide box">
+          <div class="box-img">
+            <img src="https://upload.wikimedia.org/wikipedia/en/7/74/Guardians_of_the_Galaxy_Vol._3_poster.jpg" alt="">
+          </div>
+          <h3>Guardiões da Galaxia</h3>
+          <span>150 min | Ação</span>
+        </div>
+
+        <!--BOX 7 -->
+        <div class="swiper-slide box">
+          <div class="box-img">
+            <img src="https://lumiere-a.akamaihd.net/v1/images/gife454xsaa8wv-_3e8071e7.jpeg" alt="">
+          </div>
+          <h3>Divertida-Mente 2</h3>
+          <span>100 min | Animação</span>
+        </div>
+
+        <!--BOX 8 -->
+        <div class="swiper-slide box">
+          <div class="box-img">
+            <img src="./Imagens/Filmes/demon_slayer__kimetsu_no_yaiba__infinity_castle_ver2.jpg" alt="">
+          </div>
+          <h3>Demon Slayer | Castelo Infinito (2025)</h3>
+          <span>107 min | Animação</span>
+        </div>
+
+        <!--BOX 9 -->
+        <div class="swiper-slide box">
+          <div class="box-img">
+            <img src="./Imagens/Filmes/captain-american.jpg" alt="">
+          </div>
+          <h3>Capitão América (2025)</h3>
+          <span>120 min | Ação</span>
+        </div>
+
+        <!--BOX 10 -->
+        <div class="swiper-slide box">
+          <div class="box-img">
+            <img src="./Imagens/Filmes/f1.jpg" alt="">
+          </div>
+          <h3>F1: O Filme (2025)</h3>
+          <span>150 min | Drama</span>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SERIES -->
+
+  <section class="filmes" id="series">
+    <h2 class="heading">Séries mais famosas</h2>
+
+    <!--SERIES CONTAINER-->
+    <div class="filmes-container">
+
+      <!--BOX 1-->
+      <div class="box">
+        <div class="box-img">
+          <img src="./Imagens/Filmes/Como Treinar Seu Dragão.webp" alt="">
+        </div>
+        <h3>Como treinar Seu Dragão (2025)</h3>
+        <span>140 min | Ação</span>
+      </div>
+
+      <!--BOX 2-->
+      <div class="box">
+        <div class="box-img">
+          <img src="https://i.redd.it/oal0dnbot2m21.jpg" alt="">
+        </div>
+        <h3>Vingadores: Ultimato</h3>
+        <span>240 min | Ação</span>
+      </div>
+
+      <!--BOX 3-->
+      <div class="box">
+        <div class="box-img">
+          <img src="https://posters.movieposterdb.com/22_02/2018/1270797/l_1270797_9f748b5b.jpg" alt="">
+        </div>
+        <h3>Venom</h3>
+        <span>127 min | Ação</span>
+      </div>
+
+      <!--BOX 4-->
+      <div class="box">
+        <div class="box-img">
+          <img src="https://i.redd.it/zneipeuyt77e1.jpeg" alt="">
+        </div>
+        <h3>Superman (2025)</h3>
+        <span>120 min | Ação</span>
+      </div>
+
+      <!--BOX 5-->
+      <div class="box">
+        <div class="box-img">
+          <img src="https://upload.wikimedia.org/wikipedia/en/4/4c/Deadpool_%26_Wolverine_poster.jpg" alt="">
+        </div>
+        <h3>Deadpool & Wolverine</h3>
+        <span>140 min | Ação</span>
+      </div>
+
+      <!--BOX 6-->
+      <div class="box">
+        <div class="box-img">
+          <img src="https://upload.wikimedia.org/wikipedia/en/7/74/Guardians_of_the_Galaxy_Vol._3_poster.jpg" alt="">
+        </div>
+        <h3>Guardiões da Galaxia</h3>
+        <span>150 min | Ação</span>
+      </div>
+
+      <!--BOX 7 -->
+      <div class="box">
+        <div class="box-img">
+          <img src="https://lumiere-a.akamaihd.net/v1/images/gife454xsaa8wv-_3e8071e7.jpeg" alt="">
+        </div>
+        <h3>Divertida-Mente 2</h3>
+        <span>100 min | Animação</span>
+      </div>
+
+      <!--BOX 8 -->
+      <div class="box">
+        <div class="box-img">
+          <img src="./Imagens/Filmes/demon_slayer__kimetsu_no_yaiba__infinity_castle_ver2.jpg" alt="">
+        </div>
+        <h3>Demon Slayer | Castelo Infinito (2025)</h3>
+        <span>107 min | Animação</span>
+      </div>
+
+      <!--BOX 9 -->
+      <div class="box">
+        <div class="box-img">
+          <img src="./Imagens/Filmes/captain-american.jpg" alt="">
+        </div>
+        <h3>Capitão América (2025)</h3>
+        <span>120 min | Ação</span>
+      </div>
+
+      <!--BOX 10 -->
+      <div class="box">
+        <div class="box-img">
+          <img src="./Imagens/Filmes/f1.jpg" alt="">
+        </div>
+        <h3>F1: O Filme (2025)</h3>
+        <span>150 min | Drama</span>
+      </div>
+    </div>
+  </section>
+
+  <!--RODAPÉ-->
+  <footer>
+    <div id="footer_content">
+      <!-- Coluna 1: Logo e Texto -->
+      <div id="footer_contacts">
+        <img src="./Imagens/Logo_Cisney+_1.png" alt="Logo">
+      </div>
+
+      <!-- Coluna 2: Suporte -->
+      <ul class="footerList">
+        <li>
+          <h3>Suporte</h3>
+        </li>
+        <li><a href="#" class="footer_link">Help</a></li>
+        <li><a href="#" class="footer_link">Envie-nos comentários</a></li>
+        <li><a href="#" class="footer_link">Termos e aviso de privacidade</a></li>
+      </ul>
+
+      <!-- Coluna 3: Sobre nós -->
+      <ul class="footerList">
+        <li>
+          <h3>Sobre-nós</h3>
+        </li>
+        <li><a href="#" class="footer_link">Informações da empresa</a></li>
+        <li><a href="#" class="footer_link">Contato</a></li>
+        <li><a href="#" class="footer_link">Blog</a></li>
+      </ul>
+      <!-- Coluna 4: Newsletter -->
+      <div id="footer_subscribe">
+        <h3>Inscreva-se</h3>
+        <p>Digite seu e-mail para receber notificações sobre nossas novidades e soluções.</p>
+        <div id="input_group">
+          <input type="email" id="email" placeholder="Seu e-mail">
+          <button>
+            <i class="fa-solid fa-envelope"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- Copyright -->
+    <div id="footer_copyright">
+      © 1996-2025, CisneyPlus.com, Inc. ou suas afiliadas
+    </div>
+  </footer>
+
+  <!--LINK JS-->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="./JavaScript/main.js"></script>
+
+</body>
+
+</html>
